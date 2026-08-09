@@ -405,7 +405,7 @@ Location aggregations on `fact_songplays` are fastest because they avoid multi-t
 git clone https://github.com/<your-username>/music-streaming-data-warehouse.git
 cd music-streaming-data-warehouse
 
-pip install boto3 botocore psycopg2-binary pandas
+pip install -r requirements.txt
 ```
 
 ### 2. Configure credentials
@@ -539,6 +539,7 @@ Provisioning a Redshift cluster, IAM role, and security group manually is error-
 ```
 .
 ├── README.md                 # Project documentation
+├── requirements.txt          # Python dependencies
 ├── dwh.cfg.example           # Configuration template (copy to dwh.cfg)
 ├── sql_queries.py            # All DDL, COPY, and INSERT statements
 ├── redshift_setup.py         # AWS infrastructure provisioning (IAM, cluster, networking)
